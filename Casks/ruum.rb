@@ -1,13 +1,13 @@
 cask "ruum" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2.7"
+  version "0.2.8"
 
   on_arm do
-    sha256 "7f3861efd418544fd8312f589f9e4e977133e427b919b8b9e623cbd7010f6b0d"
+    sha256 "d907ed9014d73e26baf80e1fb828ccda98652db75b81bbf840a8bf4274a10923"
   end
   on_intel do
-    sha256 "d40df6895804c109bea61c86bbd79f74b615063c7cef5ea4f53af591c634971b"
+    sha256 "96c8d8f72a6f3c26bc02a4257c70e073a719791414fd260d658da6db6a1b2ac5"
   end
 
   url "https://github.com/JsonLee12138/Ruum/releases/download/v#{version}/ruum-#{version}-#{arch}-macos.dmg"
